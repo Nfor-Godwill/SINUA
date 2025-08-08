@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 1.25rem;
+    font-family: Montserrat;
+}
+
+body {
+    background-image: linear-gradient(to bottom, #d4e9ff, white);
+}
+
+/* mobile */
+@media(max-width: 480px) {
+    .sinua {
+        margin: 0%;
+        text-align: center;
+    }
+}
+
+.sinua {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 5rem;
+}
+
+.nav-list {
+    display: flex;
+    font-weight: 600;
+}
+
+.nav-list li {
+    margin: 0 4rem;
+    list-style: none;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-list li a:hover {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3362f1;
+    padding-bottom: 0.5rem;
+    border-bottom: #3362f1 5px solid;
+}
+
+.nav-list a.active {
+    font-size: 1.5rem;
+    color: #3362f1;
+    font-weight: bold;
+    padding-bottom: 0.5rem;
+    border-bottom: #3362f1 5px solid;
+}
+
+.signup a {
+    margin-left: 2rem;
+    text-decoration: none;
+    color: black;
+}
+
+a.login {
+    border: #3362f1 2px solid;
+    color: #3362f1;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+a.login:hover {
+    background-color: #3362f1;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+a.register {
+    border: #3362f1 2px solid;
+    color: #3362f1;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+a.register:hover {
+    background-color: #3362f1;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 5rem;
+    display: block;
+}
+
+
+.hero h2 {
+    font-size: 5rem;
+    margin: 0 20rem;
+    margin-top: 2rem;
+    background-image: url('images/back.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.learn a {
+    font-weight: bold;
+    color: #3362f1;
+    background-color: #c3dbfe;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+}
+
+.comp {
+    font-size: 5rem;
+    color: #3362f1;
+}
+
+.ready {
+    margin: 0 35rem;
+    margin-top: 2rem;
+    font-weight: 450;
+    margin-bottom: 2.5rem;
+}
+
+.get {
+    text-decoration: none;
+    color: white;
+    background-color: #3362f1;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.get:hover {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #000000;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+.shade img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    border: #3362f1 2px solid;
+    margin-right: -0.5rem;
+    object-fit: cover;
+}
+
+.fa-star {
+    color: rgb(100, 150, 1);
+}
+
+.rating {
+    margin-left: 2rem;
+}
+
+.layering {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 3rem;
+}
+
+.stats {
+    margin-top: 6rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dash {
+    border-radius: 1.5rem;
+    object-fit: cover;
+    height: 40rem;
+    width: 70rem;
+}
+
+.student {
+    width: 24rem;
+    height: 20rem;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+}
+
+.student h1 {
+    font-size: 2.5rem;
+    font-family: poppins;
+    margin-bottom: 2.5rem;
+}
+
+.users {
+    margin-bottom: 2.5rem;
+    font-size: 1rem;
+    width: 20rem;
+}
+
+.testimonials {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.testimonials:hover {
+    color: #3362f1;
+}
+
+.fa-chevron-right {
+    margin-left: 1rem;
+}
+
+.instructor h1 {
+    font-size: 2.5rem;
+    font-family: poppins;
+}
+
+.instructor {
+    margin-left: 1.5rem;
+    width: 20rem;
+    height: 20rem;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+}
+
+.taught {
+    margin-bottom: 2.5rem;
+    font-size: 1rem;
+    width: 16rem;
+}
+
+.course h1 {
+    font-size: 2.5rem;
+    font-family: poppins;
+    margin-bottom: 2.5rem;
+}
+
+.course {
+    width: 46rem;
+    height: 19rem;
+    background-color: #3362f1;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    color: white;
+}
+
+.enjoy {
+    margin-bottom: 4rem;
+    font-size: 1rem;
+}
+
+.all {
+    text-decoration: none;
+    font-weight: bold;
+    color: #3362f1;
+    background-color: white;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+}
+
+.all:hover {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000000;
+
+}
+
+.school {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.uni {
+    margin-left: 2rem;
+}
+
+.sponsors ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 15rem 0;
+}
+
+.sponsor-list img {
+    margin-left: 3rem;
+    width: 4rem;
+    height: 4rem;
+    object-fit: contain;
+    /* background-color: #a9abb0; */
+    border-radius: 10%;
+}
+
+.size {
+    width: 10rem;
+    height: 10rem;
+}
+
+.elevate {
+    display: flex;
+    justify-content: center;
+}
+
+/* elevate-list{
+    display: flex;
+} */
+.elevate h4 {
+    color: #3362f1;
+    text-transform: uppercase;
+    font-size: 1rem;
+    background-color: #c3dbfe;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    max-width: 16rem;
+}
+
+.elevate h1 {
+    font-size: 3rem;
+}
+
+.elevate ul {
+    list-style: none;
+    display: flex;
+    margin-left: 2rem;
+}
+
+.elevate li {
+    margin-left: 1rem;
+    border: black 1px solid;
+    padding: 1rem 1.5rem;
+    border-radius: 0.75rem;
+}
+
+.fa-table-cells-large {
+    margin-right: 1rem;
+}
+
+.fa-square-binary {
+    margin-right: 1rem;
+}
+
+.fa-palette {
+    margin-right: 1rem;
+}
+
+.fa-universal-access {
+    margin-right: 1rem;
+}
+
+.elevate li:hover {
+    background-color: #3362f1;
+    color: white;
+    border: none;
+}
+
+.elevate a {
+    text-decoration: none;
+    color: black;
+}
